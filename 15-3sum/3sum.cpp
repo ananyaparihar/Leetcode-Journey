@@ -13,9 +13,8 @@ public:
                 int s=nums[left]+nums[right];
                 if(s==sum){
                     ans.push_back({nums[i],nums[left],nums[right]});
-                
-                left++;
-                right--;
+                    left++;
+                    right--;
                 while(left<n && nums[left]==nums[left-1]){
                     left++;
                 }
